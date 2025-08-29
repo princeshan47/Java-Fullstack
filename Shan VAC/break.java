@@ -1,0 +1,12 @@
+public class breakandcontinue{
+public static void main(String[] args) {
+for (int i =1; i <=5; i++) {
+if(i==3) {
+break;
+}
+System.out.println("------------------------------");
+for (int 1= i<=10; i++) {
+if(i==7) {
+}
+System.out.println(i);
+}        143
